@@ -152,3 +152,11 @@ MIT License - See LICENSE file for details
 ## 🙏 Acknowledgments
 
 Built for the digital identity protection of Indian citizens.
+
+
+## Project documentation
+
+- [Contributing](CONTRIBUTING.md)
+- [Code of Conduct](CODE_OF_CONDUCT.md)
+- [Security policy](SECURITY.md)
+- [Changelog](CHANGELOG.md)
